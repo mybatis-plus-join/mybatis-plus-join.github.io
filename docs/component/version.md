@@ -4,18 +4,18 @@
 <dependency>
     <groupId>com.github.yulichang</groupId>
     <artifactId>mybatis-plus-join-boot-starter</artifactId>
-    <version>1.5.9</version>
+    <version>1.5.10</version>
 </dependency>
 ```
 
 
 ```groovy [Gradle]
 //Gradle
-implementation group: 'com.github.yulichang', name: 'mybatis-plus-join-boot-starter', version: '1.5.9'
+implementation group: 'com.github.yulichang', name: 'mybatis-plus-join-boot-starter', version: '1.5.10'
 //Gradle short
-implementation 'com.github.yulichang:mybatis-plus-join-boot-starter:1.5.9'
+implementation 'com.github.yulichang:mybatis-plus-join-boot-starter:1.5.10'
 //Gradle kotlin
-implementation("com.github.yulichang:mybatis-plus-join-boot-starter:1.5.9")
+implementation("com.github.yulichang:mybatis-plus-join-boot-starter:1.5.10")
 ```
 
 :::
@@ -24,5 +24,5 @@ implementation("com.github.yulichang:mybatis-plus-join-boot-starter:1.5.9")
 
 | Mybatis-Plus-Join | Mybatis-Plus   |
 |-------------------|----------------|
-| 1.5.9             | 3.5.17+        |
+| 1.5.10            | 3.5.17+        |
 | 1.5.8             | 3.1.2 - 3.5.16 |
